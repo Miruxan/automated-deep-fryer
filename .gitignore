@@ -1,0 +1,13 @@
+# Kept locally, not published (the thesis and logbook contain personal ID details)
+_not_for_github/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Arduino build output
+build/
+*.hex
+*.elf
